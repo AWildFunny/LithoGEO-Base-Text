@@ -1,0 +1,3 @@
+# Original weights are restored locally via scripts/merge_weights.py
+model-*.safetensors
+push_log.txt
